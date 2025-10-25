@@ -1,0 +1,29 @@
+{
+  "name": "telegram-notifier-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for sending Telegram notifications",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "telegram-notifier-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "telegram",
+    "notifications"
+  ],
+  "author": "Yarden Porat",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  }
+}
